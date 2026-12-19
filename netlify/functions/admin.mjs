@@ -117,7 +117,7 @@ async function seasonHelper() {
   const baseName = (n) => n.replace(/\s*\d{2,4}-\d{2,4}\s*$/, '').trim().toLowerCase();
   const out = [];
   for (const comp of site.competitions) {
-    const candidates = catalogue.filter((c) => baseName(c.naziv) === comp.label.toLowerCase() && c.spol === (comp.gender === 'f' ? 1 : 0));
+    const candidates = catalogue.filter((c) => baseName(c.naziv) === comp.label.replace(/\s*·\s*Seria\s+\S+$/i, '').toLowerCase() && c.spol === (comp.gender === 'f' ? 1 : 0));
     for (const cand of candidates) {
       const raw = await loadCompetitionRaw(cand.broj);
       const seriesList = raw.lige.map((l) => {

@@ -88,8 +88,9 @@ Totul se schimba intr-un singur fisier: `config/site.config.mjs`.
   - `seriesId` = numarul seriei (`lige[].broj` din fisierul competitiei);
   - `gender` = `'f'` sau `'m'`; `key` = un nume intern scurt, care nu se mai schimba intre sezoane.
 
-  In fisier exista deja, comentate, randurile pentru U15/U17/U19 Juniori si Divizia A Masculin
-  (2108, 2107, 2106, 2100): stergi `//` si completezi `seriesId`.
+  Baietii sunt adaugati din 19.12.2026 (U15, U17 seriile E si F, U19, Divizia A Masculin).
+  Daca o competitie are echipe brasovene in doua serii, se pun doua randuri cu `key` diferit si
+  eticheta „… · Seria X” (ex. U17 Juniori), ca pe site sa apara separat.
 - **Club nou din judet**: adaugi un rand in `clubs` (numele exact din datele FRH in `sourceName`,
   iar in `clubId` numarul clubului, campurile `k1`/`k2` ale unui meci).
 - **Diacritice** in nume de echipe si sali: lista `diacritics` (datele FRH nu au diacritice).
