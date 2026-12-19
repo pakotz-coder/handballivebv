@@ -24,11 +24,12 @@ export const config = {
     { key: 'u17f', label: 'U17 Junioare', category: 'U17', gender: 'f', compId: 2109, seriesId: 4252, aliases: ['u17', 'j2', 'junioare 2', 'junioare ii'] },
     { key: 'u19f', label: 'U19 Junioare', category: 'U19', gender: 'f', compId: 2111, seriesId: 4277, aliases: ['u19', 'j1', 'junioare 1', 'junioare i'] },
     { key: 'divaf', label: 'Divizia A Feminin', category: 'Divizia A', gender: 'f', compId: 2099, seriesId: 4210, aliases: ['divizia a', 'div a'] },
-    // Exemple pentru baieti (sezonul 26-27). Se completeaza seriesId cu seria dorita si se sterge "//":
-    // { key: 'u15m', label: 'U15 Juniori', category: 'U15', gender: 'm', compId: 2108, seriesId: 0, aliases: ['u15', 'j3'] },
-    // { key: 'u17m', label: 'U17 Juniori', category: 'U17', gender: 'm', compId: 2107, seriesId: 0, aliases: ['u17', 'j2'] },
-    // { key: 'u19m', label: 'U19 Juniori', category: 'U19', gender: 'm', compId: 2106, seriesId: 0, aliases: ['u19', 'j1'] },
-    // { key: 'divam', label: 'Divizia A Masculin', category: 'Divizia A', gender: 'm', compId: 2100, seriesId: 0, aliases: ['divizia a'] },
+    // Baieti (sezonul 26-27): seria in care joaca echipele brasovene. La U17 sunt doua serii (E si F).
+    { key: 'u15m', label: 'U15 Juniori', category: 'U15', gender: 'm', compId: 2108, seriesId: 4244, aliases: ['u15', 'j3', 'juniori 3', 'juniori iii'] },
+    { key: 'u17m-e', label: 'U17 Juniori · Seria E', category: 'U17', gender: 'm', compId: 2107, seriesId: 4236, aliases: ['u17', 'j2', 'juniori 2', 'juniori ii'] },
+    { key: 'u17m-f', label: 'U17 Juniori · Seria F', category: 'U17', gender: 'm', compId: 2107, seriesId: 4237, aliases: ['u17', 'j2', 'juniori 2', 'juniori ii'] },
+    { key: 'u19m', label: 'U19 Juniori', category: 'U19', gender: 'm', compId: 2106, seriesId: 4230, aliases: ['u19', 'j1', 'juniori 1', 'juniori i'] },
+    { key: 'divam', label: 'Divizia A Masculin', category: 'Divizia A', gender: 'm', compId: 2100, seriesId: 4213, aliases: ['divizia a', 'div a'] },
   ],
 
   // Cluburile din judetul Brasov. sourceName = numele exact din datele FRH (fara diacritice);
@@ -37,6 +38,7 @@ export const config = {
     { slug: 'corona-brasov', name: 'CSM Corona Brașov', sourceName: 'CSM Corona Brasov', clubId: 20494, city: 'Brașov' },
     { slug: 'transilvania-brasov', name: 'ACS Transilvania Brașov', sourceName: 'ACS Transilvania Brasov', clubId: 25912, city: 'Brașov' },
     { slug: 'dinamo-brasov', name: 'CSS Dinamo Brașov', sourceName: 'CSS Dinamo Brasov', clubId: 25911, city: 'Brașov' },
+    { slug: 'avatar-brasov', name: 'ACS Avatar Brașov', sourceName: 'ACS Avatar Brasov', clubId: 25660, city: 'Brașov' },
     { slug: 'kids-tampa-brasov', name: 'ACS Kids Tâmpa 2015 Brașov', sourceName: 'ACS KIDS TAMPA 2015 Brasov', clubId: 25781, city: 'Brașov' },
     { slug: 'sporting-ghimbav', name: 'ACS Sporting Ghimbav', sourceName: 'ACS Sporting Ghimbav', clubId: 25770, city: 'Ghimbav' },
     { slug: 'teutonii-ghimbav', name: 'CSO Teutonii Ghimbav', sourceName: 'CSO Teutonii Ghimbav', clubId: 25861, city: 'Ghimbav' },

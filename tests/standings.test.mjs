@@ -30,7 +30,9 @@ test('fisierul competitiei (cu chei fara ghilimele) se citeste fara a executa co
   assert.equal(looseParse(text).statistika.mu, 8);
 });
 
-for (const comp of config.competitions) {
+// Doar competitiile din instantaneul salvat (fetele, 11.11.2026). Celelalte sunt verificate de site
+// la fiecare citire, fata de clasamentul oficial (campul "verified" din /api/data).
+for (const comp of config.competitions.filter((c) => snapshot.has(c.compId))) {
   test(`clasament ${comp.label}: calculat = oficial (frhlive2.com, 11.11.2026)`, () => {
     const series = normalizeSeries(comp, parseCompetition(competitionFile(snapshot.get(comp.compId))));
     const computed = computeStandings(series.matches, series.official);
